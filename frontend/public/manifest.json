@@ -1,0 +1,21 @@
+{
+  "name": "LBS Odyssey",
+  "short_name": "LBS Odyssey",
+  "description": "L'Odyssée interactive de Lomé Business School",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1929",
+  "theme_color": "#40e0d0",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

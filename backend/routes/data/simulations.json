@@ -1,0 +1,14 @@
+{
+  "simulations": [
+    {
+      "id": 1700000000000,
+      "programme": "Bachelor en Intelligence Artificielle & Innovation",
+      "competences": ["Conception robotique", "Programmation embarquée", "Développement web"],
+      "debouchages": ["Ingénieur roboticien", "Développeur full-stack"],
+      "clubs": ["Robotique", "Informatique"],
+      "profil": "Bac",
+      "interets": ["technologie", "innovation"],
+      "timestamp": "2024-01-15T10:30:00Z"
+    }
+  ]
+}

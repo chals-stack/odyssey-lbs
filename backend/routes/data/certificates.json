@@ -1,0 +1,18 @@
+{
+  "certificates": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440000",
+      "numero": "LBS-2024-0001",
+      "userId": "user-001",
+      "nom": "AMOUZOU-ABLO",
+      "prenom": "Cédric Jean-Marc",
+      "email": "cedric.amouzou@lbs.tg",
+      "clubs": ["Robotique", "Informatique", "Otaku", "Jeux Vidéos"],
+      "programme": "Bachelor en Intelligence Artificielle & Développement de Jeux Vidéos",
+      "dateGeneration": "2024-03-11T09:35:00Z",
+      "qrCode": "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://lbs.tg/verify/550e8400-e29b-41d4-a716-446655440000",
+      "urlVerification": "https://lbs.tg/verify/550e8400-e29b-41d4-a716-446655440000",
+      "style": "otaku-gaming-theme"
+    }
+  ]
+}
